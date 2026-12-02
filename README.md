@@ -41,7 +41,7 @@ Vahaan Bazaar simplifies buying and selling bikes, tracking multi-shop inventori
 🚀 Getting Started
 bash
 # Clone the repo
-git clone https://github.com/fayaz777-fz/Vahaan_Bazaar.git
+git clone https://github.com/fz-shaik/Vahaan_Bazaar
 
 # Install dependencies (frontend/backend)
 cd frontend && npm install
