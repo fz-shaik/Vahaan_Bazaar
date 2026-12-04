@@ -50,6 +50,8 @@ cd backend && npm install
 # Run the app
 npm start
 Configure your database connection for PostgreSQL, MongoDB, or SQLite in the backend config file.
+
+#
 [node server.js]   -> backend 
 [npm run dev ]     -> frontend 
 
